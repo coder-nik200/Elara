@@ -1,0 +1,6 @@
+{
+  "name": "Elara Luxury Wear",
+  "description": "Elara is a luxury ethnic wear fashion platform showcasing premium collections with a secure checkout, admin control center, and product tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
